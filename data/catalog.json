@@ -1,0 +1,1467 @@
+{
+  "schema_version": 1,
+  "purpose": "Validation-only M1 evidence record; does not generate pages.",
+  "authority": "../reports/2026-10-11/evidence/catalog-records.json",
+  "shared_asin_exceptions": [],
+  "records": [
+    {
+      "id": "book-100-vehicles-coloring-book-for-toddlers",
+      "title": "100 Vehicles Coloring Book for Toddlers",
+      "retailer_title": "100 VEHICLES Coloring Book for Toddlers Age 1-3: Large Cute Simple Easy Fun Activity Book of Cars Trains and Planes for Boys Girls Toddlers Preschool Kindergarten Homeschool Children and Kids",
+      "kind": "coloring-book",
+      "category": "Vehicles",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CNKJ9FBB",
+      "retailer_url": "https://www.amazon.com/dp/B0CNKJ9FBB",
+      "cover": "images/100-vehicles.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "f13fe57ce04293c7e1168b07c68fe0993c331b6296b21fdd09d899101ef8fa4e",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-100-vehicles-coloring-book-for-toddlers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CNKJ9FBB",
+        "url": "https://a.co/d/9eYiexK",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 104
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-50-vehicles-coloring-book-for-toddlers",
+      "title": "50 Vehicles Coloring Book for Toddlers",
+      "retailer_title": "50 VEHICLES Coloring Book for Toddlers Age 1-3 Travel Size: Large Cute Simple Easy Fun Activity Book of Cars Trains and Planes for Boys Girls Toddlers ... (First Coloring Books For Toddlers Age 1-3)",
+      "kind": "coloring-book",
+      "category": "Vehicles",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CNNKBQBX",
+      "retailer_url": "https://www.amazon.com/dp/B0CNNKBQBX",
+      "cover": "images/50-vehicles.jpg",
+      "native_dimensions": [
+        1200,
+        601
+      ],
+      "cover_sha256": "c2cb470de40c906877360d22262c5ae4aea3d4d396f2b0f5dcb24d3ab69fc8b4",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-50-vehicles-coloring-book-for-toddlers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CNNKBQBX",
+        "url": "https://a.co/d/0mINVRm",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 115
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-dogs-in-cars",
+      "title": "Dogs in Cars",
+      "retailer_title": "\"DOGS-IN-CARS\" A Mandala Coloring Book for Boys, Girls, Teens, Men, Women, Adults and Seniors: Large Cute Easy Fun Humorous Activity Book of 50 ... Mindful Inspirational Meditation Dog Images",
+      "kind": "coloring-book",
+      "category": "Animals",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CTC1ZWTY",
+      "retailer_url": "https://www.amazon.com/dp/B0CTC1ZWTY",
+      "cover": "images/dogs-in-cars.jpg",
+      "native_dimensions": [
+        1200,
+        600
+      ],
+      "cover_sha256": "ad7f523f717ee4bb3a3f2238bd7bb2a706846ef40f1c77995e18d31af4bfa9bb",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-dogs-in-cars",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json",
+        "../reports/2026-10-11/evidence/owner-decisions.json"
+      ],
+      "legacy": {
+        "asin": "B0CTC1ZWTY",
+        "url": "https://a.co/d/7svpHtA",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 126
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-my-best-friend",
+      "title": "My Best Friend",
+      "retailer_title": "DOG MANDALA COLORING BOOK FOR ADULTS 50 Black-Line Mandalas on Lovable Dog Faces: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns (Dogs)",
+      "kind": "coloring-book",
+      "category": "Animals",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BV412GBL",
+      "retailer_url": "https://www.amazon.com/dp/B0BV412GBL",
+      "cover": "images/dog-cover.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "be7adcb9af73c6a617c946171765dbd2ccd87b119aaf9d029f36b918426e58df",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-my-best-friend",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BV412GBL",
+        "url": "https://amzn.to/3Eb1Ho2",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 137
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-intricate-mandalas",
+      "title": "Intricate Mandalas",
+      "retailer_title": "MANDALA COLORING BOOK FOR ADULTS 50 Round Intricate Black-Line Mandalas: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BTRVHZHD",
+      "retailer_url": "https://www.amazon.com/dp/B0BTRVHZHD",
+      "cover": "images/intricate-mandala-cover.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "942649cf074b64af96c5d3b77df5c6dfd7c258ddffd90fd6057ef6cb2c8f3c40",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-intricate-mandalas",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BTRVHZHD",
+        "url": "https://amzn.to/411RSTi",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 148
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-animal-mandalas",
+      "title": "Animal Mandalas",
+      "retailer_title": "ANIMAL MANDALA COLORING BOOK FOR ADULTS 50 Intricate Black-Line Mandalas of the Wild Kingdom: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BTRKMQFV",
+      "retailer_url": "https://www.amazon.com/dp/B0BTRKMQFV",
+      "cover": "images/animal-cover-3.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "f762fb72e4eb0f19af0432f2769345bf5686ca60b75eab02174debe02f2d87b1",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-animal-mandalas",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BTRKMQFV",
+        "url": "https://amzn.to/3Iupd2d",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 159
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-fantasy-landscapes",
+      "title": "Fantasy Landscapes",
+      "retailer_title": "FANTASY LANDSCAPE COLORING BOOK FOR ADULTS 50 Large Easy Abstract Fantasy Landscapes Nature Cities Castles: Peaceful Relaxing Stress Relieving ADHD ... Zen Meditation Gray Scale Black Line Scenes",
+      "kind": "coloring-book",
+      "category": "Imagination",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0C2RF59XZ",
+      "retailer_url": "https://www.amazon.com/dp/B0C2RF59XZ",
+      "cover": "images/fantasy-landscapes.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "0bb13c05dc398e171ffd2baa785c1bcdf91658b5c44451723d0c42ed01946fe2",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-fantasy-landscapes",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0C2RF59XZ",
+        "url": "https://a.co/d/59XyDhg",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 170
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-follow-your-dreams",
+      "title": "Follow Your Dreams",
+      "retailer_title": "POSITIVE AFFIRMATION COLORING BOOK FOR KIDS: Ages 8 - 12, \"FOLLOW YOUR DREAMS\", Set Forth on Big Adventure with 50 Cute Furry Friends: RAISING ... & ... & Affirmations, Great Gift (\"CONFIDENT KID\")",
+      "kind": "coloring-book",
+      "category": "Inspiration",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CJ41XDS8",
+      "retailer_url": "https://www.amazon.com/dp/B0CJ41XDS8",
+      "cover": "images/follow-your-dreams.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "8326fd2cb7943e27b598adfc5790608f5a46347500f64be90b188607b88047a9",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-follow-your-dreams",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CJ41XDS8",
+        "url": "https://a.co/d/fzpKPgK",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 181
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-25-land-vehicles-coloring-book-for-toddlers",
+      "title": "25 Land Vehicles Coloring Book for Toddlers",
+      "retailer_title": "25 LAND VEHICLES Coloring Book for Toddlers Age 1-3 Travel Size: Large Cute Simple Easy Fun Activity Book of Cars Trucks Trains & Construction ... Kindergarten Homeschool Children and Kids",
+      "kind": "coloring-book",
+      "category": "Vehicles",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CNTWB9VS",
+      "retailer_url": "https://www.amazon.com/dp/B0CNTWB9VS",
+      "cover": "images/land-vehicles.jpg",
+      "native_dimensions": [
+        1200,
+        606
+      ],
+      "cover_sha256": "fed6730c6aa685df383af68fe7b718f43ad4d5aad0caa53aec195df4f5b0816d",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-25-land-vehicles-coloring-book-for-toddlers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CNTWB9VS",
+        "url": "https://a.co/d/iky0ZvN",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 207
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-25-air-vehicles-coloring-book-for-toddlers",
+      "title": "25 Air Vehicles Coloring Book for Toddlers",
+      "retailer_title": "25 AIR VEHICLES Coloring Book for Toddlers Age 1-3 Travel Size: Large Cute Simple Easy Fun Activity Book of Helicopters Planes and Rocket ... Kindergarten Homeschool Children and Kids",
+      "kind": "coloring-book",
+      "category": "Vehicles",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CNRJ52YQ",
+      "retailer_url": "https://www.amazon.com/dp/B0CNRJ52YQ",
+      "cover": "images/air-vehicles.jpg",
+      "native_dimensions": [
+        1200,
+        606
+      ],
+      "cover_sha256": "54e2a0518d068fa5f2d2a56511857a058557bfc229849ee15bced8b48e41a00e",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-25-air-vehicles-coloring-book-for-toddlers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CNRJ52YQ",
+        "url": "https://a.co/d/4SfbHga",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 217
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-25-sea-vehicles-coloring-book-for-toddlers",
+      "title": "25 Sea Vehicles Coloring Book for Toddlers",
+      "retailer_title": "25 SEA VEHICLES Coloring Book for Toddlers Age 1-3 Travel Size: Large Cute Simple Easy Fun Activity Book of Boats Ships and Vessel Transportation for ... (First Coloring Books For Toddlers Age 1-3)",
+      "kind": "coloring-book",
+      "category": "Vehicles",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0CNTT9N97",
+      "retailer_url": "https://www.amazon.com/dp/B0CNTT9N97",
+      "cover": "images/sea-vehicles.jpg",
+      "native_dimensions": [
+        1200,
+        606
+      ],
+      "cover_sha256": "e778755f2c47325f8e87865eba910ac92b428057b85e53d34da36ef5ffeb2f24",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-25-sea-vehicles-coloring-book-for-toddlers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0CNTT9N97",
+        "url": "https://a.co/d/4dCWyWZ",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 227
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-feline-faces",
+      "title": "Feline Faces",
+      "retailer_title": "MAGNIFICENT CAT MANDALA COLORING BOOK FOR ADULTS 50 Black Line Mandalas on Regal Feline Faces: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy ... Inspirational Zen Meditation Patterns (CATS)",
+      "kind": "coloring-book",
+      "category": "Animals",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BVDMCHVH",
+      "retailer_url": "https://www.amazon.com/dp/B0BVDMCHVH",
+      "cover": "images/cat-cover-2.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "dd585f5466ee2ec9f91a9afb0c703c9293d898515cd7e8f796563055795d2bf7",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-feline-faces",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BVDMCHVH",
+        "url": "https://amzn.to/3S4H7f9",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 237
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-miniature-schnauzers",
+      "title": "Miniature Schnauzers",
+      "retailer_title": "Lovable Dogs Coloring Book for Adults MINIATURE SCHNAUZERS with Funny Quotes From Dogs: Gray Scale Fast & Fun No Drawing Required Pencil Marker Pen ... Men Women Boys Girls Inspirational Cute Book",
+      "kind": "coloring-book",
+      "category": "Animals",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B08VCJ1K4P",
+      "retailer_url": "https://www.amazon.com/dp/B08VCJ1K4P",
+      "cover": "images/mini-shnzr-wide.jpg",
+      "native_dimensions": [
+        1200,
+        777
+      ],
+      "cover_sha256": "8145d7bb4da33f73201da5c90f1963c11bf0512716e7f9629c7fd4f17952fc2f",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-miniature-schnauzers",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B08VCJ1K4P",
+        "url": "https://amzn.to/3cOP9pD",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 247
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-heart-mandalas",
+      "title": "Heart Mandalas",
+      "retailer_title": "HEART MANDALA COLORING BOOK FOR ADULTS 50 Heart Shaped Mandalas with I LOVE YOU: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BTRNB7LK",
+      "retailer_url": "https://www.amazon.com/dp/B0BTRNB7LK",
+      "cover": "images/mandala-heart-cover-1.jpg",
+      "native_dimensions": [
+        1200,
+        771
+      ],
+      "cover_sha256": "eab4e0f1bbb040f033d27843ecf30fcfd20f8d187da5134472b703ac2b45ee2e",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-heart-mandalas",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BTRNB7LK",
+        "url": "https://amzn.to/3Kbcbrl",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 257
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-mini-mandalas-box-set",
+      "title": "Mini Mandalas Box Set",
+      "retailer_title": "\"MANDIES\" VOL 1-3 COMBINED Travel Size Mini Mandala Coloring Book Patterns for Adults: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BW2LMPSB",
+      "retailer_url": "https://www.amazon.com/dp/B0BW2LMPSB",
+      "cover": "images/mini-mandala-cover-bundle-set.jpg",
+      "native_dimensions": [
+        1200,
+        600
+      ],
+      "cover_sha256": "509763f72069e42bc963cf0c5fbebe8c68d307044712f88a154340445c22712d",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-mini-mandalas-box-set",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-replacement-editions.json"
+      ],
+      "legacy": {
+        "asin": "B0BVTFRP3H",
+        "url": "https://amzn.to/3K80u4X",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 267
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-mini-mandalas-volume-1",
+      "title": "Mini Mandalas Volume 1",
+      "retailer_title": "\"MANDIES\" VOL 1 Travel Size Mini Mandala Coloring Book Patterns for Adults: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BVT7HJBY",
+      "retailer_url": "https://www.amazon.com/dp/B0BVT7HJBY",
+      "cover": "images/mini-mandala-cover-vol-1.jpg",
+      "native_dimensions": [
+        1200,
+        607
+      ],
+      "cover_sha256": "f5fe78bb5f8678e68b5a3706a9ec622fa183378ab35221ad7cf9ab00de32a683",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-mini-mandalas-volume-1",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-replacement-editions.json"
+      ],
+      "legacy": {
+        "asin": "B0BVTFRP3H",
+        "url": "https://amzn.to/3K80u4X",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 277
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-mini-mandalas-volume-2",
+      "title": "Mini Mandalas Volume 2",
+      "retailer_title": "Independently Published 'MANDIES' Vol 2 Travel Size Mini Mandala Coloring Book: 40 Pages, 6 x 6 Inches, White Background, Matte Finish, Perfect for Adults & Kids",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BVTFRP3H",
+      "retailer_url": "https://www.amazon.com/dp/B0BVTFRP3H",
+      "cover": "images/mini-mandala-cover-vol-2.jpg",
+      "native_dimensions": [
+        1200,
+        607
+      ],
+      "cover_sha256": "8c5aa72b6f972038207dff8dee9e554655793e1188bbc81b415868287943087e",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-mini-mandalas-volume-2",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BVTFRP3H",
+        "url": "https://amzn.to/3K80u4X",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 287
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-mini-mandalas-volume-3",
+      "title": "Mini Mandalas Volume 3",
+      "retailer_title": "\"MANDIES\" VOL 3 Travel Size Mini Mandala Coloring Book Patterns for Adults: Peaceful Relaxing Stress Relieving ADHD Anxiety Therapy Mindful Inspirational Zen Meditation Patterns",
+      "kind": "coloring-book",
+      "category": "Mandalas",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BW2XKGYX",
+      "retailer_url": "https://www.amazon.com/dp/B0BW2XKGYX",
+      "cover": "images/mini-mandala-cover-vol-3.jpg",
+      "native_dimensions": [
+        1200,
+        607
+      ],
+      "cover_sha256": "47e58b6ace6b0cd11966f7724e68105ca029df86807334079de18de6984df861",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-mini-mandalas-volume-3",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-replacement-editions.json"
+      ],
+      "legacy": {
+        "asin": "B0BVTFRP3H",
+        "url": "https://amzn.to/3K80u4X",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 297
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-crazy-old-dudes-and-their-cars",
+      "title": "Crazy Old Dudes And Their Cars",
+      "retailer_title": "Classic Car Coloring Book For Adults ANTIQUE AUTOMOBILES Volume 1 Crazy Old Dudes & Their Cars: Black Line Illustrations & Funny Car Guy Quotes Relax ... by American Artist JOHN B. SATTERTHWAITE)",
+      "kind": "coloring-book",
+      "category": "Cars",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B08TZBV32S",
+      "retailer_url": "https://www.amazon.com/dp/B08TZBV32S",
+      "cover": "images/old-dudes-wide.jpg",
+      "native_dimensions": [
+        1200,
+        775
+      ],
+      "cover_sha256": "51098e663a5b1aa7fc461cb2e0e5609bf0b82cfda7b695c84c19aed12be00f74",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-crazy-old-dudes-and-their-cars",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B08TZBV32S",
+        "url": "https://amzn.to/2MFYHbO",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 307
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-pimp-my-ride",
+      "title": "Pimp My Ride",
+      "retailer_title": null,
+      "kind": "coloring-book",
+      "category": "Cars",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": null,
+      "retailer_url": null,
+      "cover": "images/pimp-wide.jpg",
+      "native_dimensions": [
+        1200,
+        777
+      ],
+      "cover_sha256": "ebcb3e6fe05648dc414f6c37d796be82d4d2e7a5ef1c2108d5d779b887c39cb3",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing inaccessible; current destination identity remains unconfirmed.",
+      "availability": "unavailable",
+      "availability_evidence": "owner_reported_delisted",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-pimp-my-ride",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json",
+        "../reports/2026-10-11/evidence/owner-decisions.json"
+      ],
+      "legacy": {
+        "asin": "B08TZ7HPB9",
+        "url": "https://amzn.to/3aIvNjl",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 317
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-vintage-wash",
+      "title": "Vintage Wash",
+      "retailer_title": "Classic Car Coloring Book for Adults ANTIQUE AUTOMOBILES Vol 3 Vintage Wash Gray Scale: Ford Model T Model A Chevrolet Special Deluxe Packard Roadster ... by American Artist JOHN B. SATTERTHWAITE)",
+      "kind": "coloring-book",
+      "category": "Cars",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B08TYVDL4V",
+      "retailer_url": "https://www.amazon.com/dp/B08TYVDL4V",
+      "cover": "images/wash-wide.jpg",
+      "native_dimensions": [
+        1200,
+        777
+      ],
+      "cover_sha256": "ddd4375a12580a88aa8f5c6703fe7e14765ef3655484f8048f954dbd8340c1ce",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-vintage-wash",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B08TYVDL4V",
+        "url": "https://amzn.to/3cXsojg",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 327
+          }
+        ]
+      }
+    },
+    {
+      "id": "book-night-rider",
+      "title": "Night Rider",
+      "retailer_title": null,
+      "kind": "coloring-book",
+      "category": "Cars",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": null,
+      "retailer_url": null,
+      "cover": "images/night-rider-wide.jpg",
+      "native_dimensions": [
+        1200,
+        777
+      ],
+      "cover_sha256": "d82f75cbe44f45a96491464a87ff30d635c1164577e5127620686938b0bd8880",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing inaccessible; current destination identity remains unconfirmed.",
+      "availability": "unavailable",
+      "availability_evidence": "owner_reported_delisted",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#book-night-rider",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json",
+        "../reports/2026-10-11/evidence/owner-decisions.json"
+      ],
+      "legacy": {
+        "asin": "B08TZ7HPB9",
+        "url": "https://amzn.to/3aIvNjl",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 337
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-hello",
+      "title": "Hello",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Greeting",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRM14HVC",
+      "retailer_url": "https://www.amazon.com/dp/B0BRM14HVC",
+      "cover": "images/journals/notebook-cover-hello.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "c129f7439a861330879af0c055031c32f8d0bb5bfb2b53ec8f586439a82c14de",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-hello",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRM14HVC",
+        "url": "https://amzn.to/3I6tabW",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 363
+          },
+          {
+            "page": "journals.html",
+            "line": 82
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-kicking-butt",
+      "title": "Kicking Butt",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Motivation",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLVRVVT",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLVRVVT",
+      "cover": "images/journals/notebook-cover-kick-butt.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "7df344e0fa57707017171654193769d938cc9cd839470a90c92559327f9fa4b7",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-kicking-butt",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLVRVVT",
+        "url": "https://amzn.to/3YRjEQt",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 374
+          },
+          {
+            "page": "journals.html",
+            "line": 93
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-every-dog-has-his-day",
+      "title": "Every Dog Has His Day",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Humor",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLT8YF9",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLT8YF9",
+      "cover": "images/journals/notebook-cover-every-dog.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "4e3c43d6e04c29763e8f71e9a9115c207527699f924755be2c874c3d3571dced",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-every-dog-has-his-day",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLT8YF9",
+        "url": "https://amzn.to/3KbwSDH",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 385
+          },
+          {
+            "page": "journals.html",
+            "line": 104
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-bug-off-i-m-a-schnauzer",
+      "title": "Bug off, I'm a Schnauzer",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Sass",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRN2N76D",
+      "retailer_url": "https://www.amazon.com/dp/B0BRN2N76D",
+      "cover": "images/journals/notebook-cover-bug-off.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "d9be8ac9e1180c9d28221a67bab472e50f7175acca3be70e0f783184b65f0d81",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-bug-off-i-m-a-schnauzer",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRN2N76D",
+        "url": "https://amzn.to/3YyNQjT",
+        "sources": [
+          {
+            "page": "index.html",
+            "line": 396
+          },
+          {
+            "page": "journals.html",
+            "line": 115
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-look-at-that-smile",
+      "title": "Look at That Smile",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Joy",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRM2N1M9",
+      "retailer_url": "https://www.amazon.com/dp/B0BRM2N1M9",
+      "cover": "images/journals/notebook-cover-smile.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "2e59097f072f9f86f6421493f2af4578fed09405163ecee05deecc63e2e5f6a1",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-look-at-that-smile",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRM2N1M9",
+        "url": "https://amzn.to/3E9ikk0",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 126
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-pillow-talk",
+      "title": "Pillow Talk",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Cozy",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRM1X98P",
+      "retailer_url": "https://www.amazon.com/dp/B0BRM1X98P",
+      "cover": "images/journals/notebook-cover-pillow-talk.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "6bc2de687e7749528c8730f60ea7fd9d3208f0c5a3492dd9475eacfef4248f6f",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-pillow-talk",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRM1X98P",
+        "url": "https://amzn.to/3HYrst0",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 137
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-hate-the-sweater",
+      "title": "Hate the Sweater",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Humor",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLXB9VX",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLXB9VX",
+      "cover": "images/journals/notebook-cover-sweater.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "43851535ad2d631e6c3eeffebce97a39e90f2214d6b422cae7590bbd2036630e",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-hate-the-sweater",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLXB9VX",
+        "url": "https://amzn.to/3KaUhoX",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 148
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-300-words-of-love",
+      "title": "300 Words of Love",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Affection",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRM1X97T",
+      "retailer_url": "https://www.amazon.com/dp/B0BRM1X97T",
+      "cover": "images/journals/notebook-cover-300-words.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "c0fe286e9b52760b03793783541ac21c2502134da607d14ad1cf608970f65e87",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-300-words-of-love",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRM1X97T",
+        "url": "https://amzn.to/3XtJetS",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 159
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-who-s-the-prettiest-of-all",
+      "title": "Who's the Prettiest of All",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Sassy",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLZX1XQ",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLZX1XQ",
+      "cover": "images/journals/notebook-cover-prettiest.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "d021ff124bbf05996301e3335fb950f6f311ec89284c39dfb44bf719302e5327",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-who-s-the-prettiest-of-all",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLZX1XQ",
+        "url": "https://amzn.to/3xnXUQL",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 170
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-just-surfing",
+      "title": "Just Surfing",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Easygoing",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRW4JHFT",
+      "retailer_url": "https://www.amazon.com/dp/B0BRW4JHFT",
+      "cover": "images/journals/notebook-cover-surf-this.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "a98dd59dee1451e8bebf6f8cdd3f0d75cbb3166fcc7702f0a194783ebbfef5c5",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-just-surfing",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRW4JHFT",
+        "url": "https://amzn.to/3XBxplg",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 181
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-major-cuteness",
+      "title": "Major Cuteness",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Cute",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRQDYDL3",
+      "retailer_url": "https://www.amazon.com/dp/B0BRQDYDL3",
+      "cover": "images/journals/notebook-cover-major-cuteness.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "a17eca685b31e7752577335a07ee3b7963f20eac73b000f90ab52b96b14e611c",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-major-cuteness",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRQDYDL3",
+        "url": "https://amzn.to/3k30bxE",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 192
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-santa-paws",
+      "title": "Santa Paws",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Seasonal",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLZX2FJ",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLZX2FJ",
+      "cover": "images/journals/notebook-cover-santa.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "fb330bc4c86cb2cc7ea660082d0a6d9f63015b6d734309f6dfd960eba891650c",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-santa-paws",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLZX2FJ",
+        "url": "https://amzn.to/3IoC1a9",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 203
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-not-going-out-in-the-rain",
+      "title": "Not Going Out in the Rain",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Humor",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLYM43H",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLYM43H",
+      "cover": "images/journals/notebook-cover-rain.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "acfc7475ac6ea39808211b6d578a1285204802fb8bfabfca30aa1713f0614ac2",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-not-going-out-in-the-rain",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLYM43H",
+        "url": "https://amzn.to/3YQTiOH",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 214
+          }
+        ]
+      }
+    },
+    {
+      "id": "journal-doing-taxes",
+      "title": "Doing Taxes",
+      "retailer_title": "LINED AND BLANK PAGE JOURNAL Lessons from My MINIATURE SCHNAUZER with Humorous Dog Quotes: Ruled Notebook Lined Journal Note Taking Diary 100 Pages 5.5\" x 8.5\" Office Home School Business Writing",
+      "kind": "journal",
+      "category": "Humor",
+      "audience": null,
+      "edition": null,
+      "audience_status": "Not separately established in reconciled M1 record; no inference from marketing prose.",
+      "edition_status": "Not separately established; exact retailer title retained.",
+      "asin": "B0BRLYBCMM",
+      "retailer_url": "https://www.amazon.com/dp/B0BRLYBCMM",
+      "cover": "images/journals/notebook-cover-taxes.jpg",
+      "native_dimensions": [
+        1200,
+        914
+      ],
+      "cover_sha256": "76b8b2b0483fd187e391ba5fcdf17b6703f180f37bd4cf46f71c70481b9133c6",
+      "verified_crop_bounds": null,
+      "crop_status": "Not established; preserve original source until implementation crop review.",
+      "fact_status": "Primary listing title and author retrieved; site cover mapping recorded.",
+      "availability": "supported-destination",
+      "availability_evidence": "Primary listing retrieved; live offer availability is not tracked.",
+      "evidence": [
+        "../reports/2026-10-11/evidence/catalog-records.json#journal-doing-taxes",
+        "../reports/2026-10-11/evidence/catalog-inventory.json",
+        "../reports/2026-10-11/evidence/http-current.json",
+        "../reports/2026-10-11/evidence/amazon-catalog-details.json"
+      ],
+      "legacy": {
+        "asin": "B0BRLYBCMM",
+        "url": "https://amzn.to/3Kt62av",
+        "sources": [
+          {
+            "page": "journals.html",
+            "line": 225
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+/* September 30 visual direction, using complete native cover artwork. */
+.carefree-page { margin:0; background:#fff9ef; color:#24333d; font:17px/1.6 'Segoe UI',Arial,sans-serif; }
+.carefree-page *, .carefree-page *::before, .carefree-page *::after { box-sizing:border-box; }
+.carefree-page #main { margin:0; }
+.carefree-page main section { padding:58px 0; background:transparent; box-shadow:none; border:0; }
+.carefree-page .container.wrap { width:min(1160px,calc(100% - 64px)); max-width:none; margin-left:auto; margin-right:auto; }
+.carefree-page a { color:#1748b5; border:0; text-underline-offset:4px; }
+.carefree-page a:focus-visible, .carefree-page button:focus-visible, .carefree-page summary:focus-visible { outline:3px solid #1748b5; outline-offset:5px; }
+.carefree-page img { display:block; max-width:100%; height:auto; }
+.carefree-page h1,.carefree-page h2,.carefree-page h3 { color:#24333d; font-family:Georgia,'Times New Roman',serif; line-height:1.08; letter-spacing:-.045em; font-weight:400; margin:0 0 24px; }
+.carefree-page h1 { font-size:clamp(42px,5vw,76px); max-width:650px; }
+.carefree-page h2 { font-size:clamp(32px,3.2vw,46px); }
+.carefree-page h3 { font-size:27px; }
+.carefree-page p { margin:0 0 22px; }
+.carefree-page .eyebrow { display:block; font-size:12px; font-weight:800; letter-spacing:.15em; text-transform:uppercase; color:#36533f; margin-bottom:16px; padding:0; background:transparent; border-radius:0; }
+.carefree-page main .hero { padding:62px 0 68px; }
+.carefree-page .hero-grid { display:grid; grid-template-columns:1.05fr 1fr; gap:64px; align-items:center; }
+.carefree-page .lede { font-size:20px; line-height:1.6; max-width:500px; color:#4b5960; margin:0 0 28px; }
+.carefree-page .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:28px 0; }
+.carefree-page .btn { display:inline-flex; justify-content:center; align-items:center; min-height:48px; padding:13px 23px; height:auto; background:#1748b5; color:#fff; text-decoration:none; border-radius:100px; font:700 15px/1.4 'Segoe UI',Arial,sans-serif; border:2px solid #1748b5; white-space:normal; box-shadow:none; cursor:pointer; }
+.carefree-page .btn:hover,.carefree-page .btn:active { background:#12398e; color:#fff; }
+.carefree-page .btn.secondary { background:transparent; color:#1748b5; }
+.carefree-page .btn.secondary:hover,.carefree-page .btn.secondary:active { background:#eaf2ff; color:#12398e; }
+.carefree-page .quiet { color:#536269; font-size:13px; }
+.carefree-page .art-stage { position:relative; background:#eaf2ff; border-radius:48% 48% 28% 30%; padding:42px 30px 36px; }
+.carefree-page .cover { position:relative; display:block; box-shadow:12px 18px 0 #24333d12; border-radius:4px; transform:rotate(3deg); }
+.carefree-page .cover img { width:100%; height:auto; object-fit:contain; }
+.carefree-page .tag { position:absolute; top:0; left:8px; z-index:1; display:block; border-radius:8px; background:#f4d887; transform:rotate(-7deg); padding:10px 18px; color:#24333d; font-size:13px; font-weight:800; box-shadow:2px 3px 0 #24333d20; }
+.carefree-page .art-caption { text-align:center; font-size:14px; color:#36516a; margin:24px 0 0; font-weight:600; }
+.carefree-page .doodle { position:absolute; right:24px; bottom:0; color:#1748b5; font:65px Georgia; transform:rotate(15deg); }
+.carefree-page main .band { background:#cee0cf66; border-top:1px solid #d9ded7; border-bottom:1px solid #d9ded7; }
+.carefree-page .section-lede { max-width:740px; color:#536269; }
+.carefree-page .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
+.carefree-page .card { background:#fff; border:1px solid #d9ded7; border-radius:20px; padding:25px; }
+.carefree-page .category { display:block; text-decoration:none; color:#24333d; min-height:180px; }
+.carefree-page .category:hover { box-shadow:0 6px 18px #24333d16; }
+.carefree-page .category strong { display:block; font:28px Georgia; margin:10px 0 6px; letter-spacing:-.04em; }
+.carefree-page .category small { font-size:15px; }
+.carefree-page .category b { float:right; font-size:22px; color:#1748b5; }
+.carefree-page .c1 { background:#eaf2ff; } .carefree-page .c2 { background:#f9e8cc; } .carefree-page .c3 { background:#f8e5df; }
+.carefree-page .shelf { background:#fff; padding:20px; border-radius:22px; border:1px solid #d9ded7; }
+.carefree-page .shelf .thumb { min-height:175px; display:flex; align-items:center; justify-content:center; border-radius:8px; background:#fff9ef; margin-bottom:18px; }
+.carefree-page .thumb img { width:100%; height:auto; object-fit:contain; }
+.carefree-page .shelf p { font-size:15px; color:#536269; }
+.carefree-page .shelf h3 { font-size:27px; margin-bottom:12px; }
+.carefree-page .shelf a { display:inline-block; padding:10px 0; font-size:15px; font-weight:700; }
+.carefree-page .two-col { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start; }
+.carefree-page .story { background:#f9e8cc; border-radius:28px; padding:38px; }
+.carefree-page .story p { margin-bottom:16px; }
+.carefree-page .crumb { display:flex; flex-wrap:wrap; align-items:center; gap:0 8px; font-size:13px; padding-top:26px; padding-bottom:26px; }
+.carefree-page .crumb a { padding:6px 0; }
+.carefree-page main .product-hero { padding:10px 0 44px; }
+.carefree-page .product-hero h1 { font-size:clamp(42px,4.5vw,64px); }
+.carefree-page .product-hero .hero-grid { grid-template-columns:.85fr 1fr; }
+.carefree-page .product-hero .art-stage { padding:35px 30px; }
+.carefree-page .facts { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:24px 0; }
+.carefree-page .fact { padding:12px 16px; border:1px solid #d9ded7; border-radius:12px; background:#fff; font-size:14px; }
+.carefree-page .fact strong { display:block; color:#24333d; }
+.carefree-page details { padding:20px 0; border-bottom:1px solid #d9ded7; }
+.carefree-page summary { cursor:pointer; font-weight:700; min-height:44px; }
+.carefree-page details p { max-width:740px; color:#536269; margin:16px 0 0; }
+.carefree-page .photo-label { font-size:12px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; color:#536269; }
+.carefree-page .section-link { display:block; margin-top:24px; margin-bottom:0; }
+.carefree-page .aplus-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin-top:28px; }
+.carefree-page figure { margin:0; min-width:0; }
+.carefree-page .gallery-open { display:block; border:1px solid #d9ded7; border-radius:12px; }
+.carefree-page .gallery-open img { width:100%; height:auto; object-fit:contain; border-radius:12px; }
+.carefree-page figcaption { margin:12px 0 0; font-size:15px; font-weight:600; }
+.carefree-page figcaption span { font-weight:400; }
+.carefree-page .specs { display:grid; grid-template-columns:1fr 1.25fr; gap:12px 20px; font-size:15px; }
+.carefree-page .specs dt { font-weight:700; } .carefree-page .specs dd { margin:0; }
+.carefree-page .preview-dialog { max-width:min(1100px,calc(100% - 36px)); width:1100px; max-height:calc(100dvh - 36px); border:2px solid #1748b5; border-radius:18px; padding:22px; background:#fff9ef; color:#24333d; overflow:auto; }
+.carefree-page .preview-dialog::backdrop { background:#24333dcc; }
+.carefree-page .dialog-toolbar { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-bottom:18px; }
+.carefree-page .dialog-toolbar h2 { margin:0; font-size:24px; }
+.carefree-page .dialog-image { width:100%; height:auto; }
+.carefree-page .dialog-caption { margin:16px 0 0; font-size:15px; }
+.carefree-page .site-header { background:#fff9ef; position:relative; }
+.carefree-page .site-brand { color:#24333d; font-family:Georgia,serif; }
+.carefree-page .site-brand strong { font-size:25px; }
+.carefree-page .site-brand small { color:#536269; }
+.carefree-page .site-cta,.carefree-page .site-menu-toggle { background:#1748b5; border:2px solid #1748b5; border-radius:100px; color:#fff; min-height:48px; }
+.carefree-page .site-menu-toggle:hover,.carefree-page .site-menu-toggle:active,.carefree-page .site-menu-toggle:focus-visible { background:#12398e; color:#fff; }
+.carefree-page .site-nav a { color:#24333d; }
+.carefree-page .site-nav a:hover,.carefree-page .site-nav a[aria-current="page"] { background:#cee0cf66; color:#24333d; }
+.carefree-page .site-footer { background:#fff9ef; border-top:1px solid #d9ded7; color:#536269; }
+.carefree-page .site-footer__brand { color:#24333d; }
+.carefree-page .site-footer__links a { color:#1748b5; }
+@media(max-width:850px) {
+ .carefree-page .container.wrap { width:calc(100% - 40px); }
+ .carefree-page .hero-grid,.carefree-page .product-hero .hero-grid { grid-template-columns:1fr; gap:30px; }
+ .carefree-page main .hero { padding:38px 0 45px; }
+ .carefree-page .art-stage { width:min(480px,100%); margin:auto; }
+ .carefree-page .cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .carefree-page .two-col { grid-template-columns:1fr; gap:26px; }
+ .carefree-page .aplus-gallery { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:520px) {
+ .carefree-page .container.wrap { width:calc(100% - 36px); }
+ .carefree-page h1 { font-size:44px; line-height:1.06; }
+ .carefree-page .lede { font-size:17px; }
+ .carefree-page .eyebrow { font-size:11px; }
+ .carefree-page .hero-grid { gap:18px; }
+ .carefree-page main .hero { padding:32px 0; }
+ .carefree-page .art-stage { padding:32px 22px 24px; max-width:360px; }
+ .carefree-page .art-caption { font-size:12px; }
+ .carefree-page .tag { font-size:11px; padding:8px 12px; }
+ .carefree-page .actions { gap:10px; margin:22px 0; }
+ .carefree-page .btn { font-size:13px; padding:12px 18px; }
+ .carefree-page main section { padding:38px 0; }
+ .carefree-page .cards { grid-template-columns:minmax(0,1fr); }
+ .carefree-page .category { min-height:145px; }
+ .carefree-page .shelf .thumb { min-height:0; }
+ .carefree-page .story { padding:26px; }
+ .carefree-page .crumb { padding-top:18px; padding-bottom:18px; }
+ .carefree-page .product-hero .hero-grid { gap:20px; }
+ .carefree-page .product-copy { display:contents; }
+ .carefree-page .product-heading { grid-row:1; }
+ .carefree-page .product-hero .art-stage { grid-row:2; width:100%; padding:23px 22px 14px; }
+ .carefree-page .product-description { grid-row:3; }
+ .carefree-page .product-heading h1 { font-size:40px; margin-bottom:0; }
+ .carefree-page .product-heading .eyebrow { margin-bottom:12px; }
+ .carefree-page .facts { gap:8px; }
+ .carefree-page .fact { padding:10px 12px; font-size:13px; }
+ .carefree-page .dialog-toolbar { flex-wrap:wrap; gap:12px; }
+ .carefree-page .preview-dialog { padding:16px; }
+}
+@media(prefers-reduced-motion:reduce) { .carefree-page * { scroll-behavior:auto; animation:none !important; transition:none !important; } }
